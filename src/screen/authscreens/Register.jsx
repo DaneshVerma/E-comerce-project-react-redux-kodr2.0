@@ -6,7 +6,6 @@ import { useNavigate } from "react-router";
 
 const Register = () => {
   const navigate = useNavigate();
-  const dispatch = useDispatch();
   const {
     register,
     handleSubmit,
@@ -18,6 +17,7 @@ const Register = () => {
     console.log(data);
     // You can send data to API here
     localStorage.setItem("auth", JSON.stringify(data));
+    navigate("/");
     reset();
   };
 

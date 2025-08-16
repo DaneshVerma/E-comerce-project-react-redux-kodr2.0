@@ -4,7 +4,7 @@ const initialState = {
     username: "",
     password: "",
     email: "",
-    isLoggedin: false,
+    isLoggedIn: false,
     isAdmin : false
 }
 
@@ -17,13 +17,13 @@ const authSlice = createSlice({
             state.username = username;
             state.password = password;
             state.email = email;
-            state.isLoggedin = true;
+            state.isLoggedIn = true;
         },
         delUser: (state) => {
             state.username = "";
             state.password = "";
             state.email = "";
-            state.isLoggedin = false;
+            state.isLoggedIn = false;
             state.isAdmin = false;
         }
     }
